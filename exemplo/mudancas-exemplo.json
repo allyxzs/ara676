@@ -1,0 +1,259 @@
+{
+  "nome": "Réplica matriz → filial (exemplo fictício, CDC simulado)",
+  "origem": "matriz",
+  "destino": "filial",
+  "eventos": [
+    {
+      "seq": 3,
+      "tabela": "pedidos",
+      "chave": "P-100",
+      "operacao": "insert",
+      "antes": null,
+      "depois": {
+        "cliente": "C-001",
+        "total": 249.9,
+        "status": "novo"
+      },
+      "versao": 1,
+      "origem": "matriz",
+      "timestamp_origem": "2026-12-15T09:00:04.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:04.095-03:00"
+    },
+    {
+      "seq": 1,
+      "tabela": "clientes",
+      "chave": "C-001",
+      "operacao": "insert",
+      "antes": null,
+      "depois": {
+        "nome": "Ana Fictícia",
+        "cidade": "Campinas",
+        "plano": "pro",
+        "token_api": "tok-ficticio-9f31"
+      },
+      "versao": 1,
+      "origem": "matriz",
+      "timestamp_origem": "2026-12-15T09:00:00.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:00.120-03:00"
+    },
+    {
+      "seq": 2,
+      "tabela": "clientes",
+      "chave": "C-002",
+      "operacao": "insert",
+      "antes": null,
+      "depois": {
+        "nome": "Bruno Fictício",
+        "cidade": "Santos",
+        "plano": "basico"
+      },
+      "versao": 1,
+      "origem": "matriz",
+      "timestamp_origem": "2026-12-15T09:00:02.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:02.180-03:00"
+    },
+    {
+      "seq": 5,
+      "tabela": "estoque",
+      "chave": "SKU-9",
+      "operacao": "insert",
+      "antes": null,
+      "depois": {
+        "produto": "Caderno fictício",
+        "quantidade": 40
+      },
+      "versao": 1,
+      "origem": "matriz",
+      "timestamp_origem": "2026-12-15T09:00:08.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:08.060-03:00"
+    },
+    {
+      "seq": 4,
+      "tabela": "clientes",
+      "chave": "C-001",
+      "operacao": "update",
+      "antes": {
+        "cidade": "Campinas"
+      },
+      "depois": {
+        "nome": "Ana Fictícia",
+        "cidade": "Valinhos",
+        "plano": "pro",
+        "token_api": "tok-ficticio-9f31"
+      },
+      "versao": 2,
+      "origem": "matriz",
+      "timestamp_origem": "2026-12-15T09:00:06.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:06.240-03:00"
+    },
+    {
+      "seq": 7,
+      "tabela": "pedidos",
+      "chave": "P-100",
+      "operacao": "update",
+      "antes": {
+        "status": "novo"
+      },
+      "depois": {
+        "cliente": "C-001",
+        "total": 249.9,
+        "status": "pago"
+      },
+      "versao": 2,
+      "origem": "matriz",
+      "timestamp_origem": "2026-12-15T09:00:12.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:12.150-03:00"
+    },
+    {
+      "seq": 6,
+      "tabela": "estoque",
+      "chave": "SKU-9",
+      "operacao": "update",
+      "antes": {
+        "quantidade": 40
+      },
+      "depois": {
+        "produto": "Caderno fictício",
+        "quantidade": 37
+      },
+      "versao": 2,
+      "origem": "matriz",
+      "timestamp_origem": "2026-12-15T09:00:10.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:10.310-03:00"
+    },
+    {
+      "seq": 5,
+      "tabela": "estoque",
+      "chave": "SKU-9",
+      "operacao": "insert",
+      "antes": null,
+      "depois": {
+        "produto": "Caderno fictício",
+        "quantidade": 40
+      },
+      "versao": 1,
+      "origem": "matriz",
+      "timestamp_origem": "2026-12-15T09:00:08.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:08.060-03:00"
+    },
+    {
+      "seq": 9,
+      "tabela": "clientes",
+      "chave": "C-002",
+      "operacao": "update",
+      "antes": {
+        "cidade": "Santos"
+      },
+      "depois": {
+        "nome": "Bruno Fictício",
+        "cidade": "Praia Grande",
+        "plano": "basico"
+      },
+      "versao": 1,
+      "origem": "filial",
+      "timestamp_origem": "2026-12-15T09:00:16.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:16.200-03:00"
+    },
+    {
+      "seq": 8,
+      "tabela": "clientes",
+      "chave": "C-003",
+      "operacao": "insert",
+      "antes": null,
+      "depois": {
+        "nome": "Carla Fictícia",
+        "cidade": "Sorocaba",
+        "plano": "basico"
+      },
+      "versao": 1,
+      "origem": "matriz",
+      "timestamp_origem": "2026-12-15T09:00:14.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:14.420-03:00"
+    },
+    {
+      "seq": 12,
+      "tabela": "pedidos",
+      "chave": "P-100",
+      "operacao": "update",
+      "antes": {
+        "status": "pago"
+      },
+      "depois": {
+        "cliente": "C-001",
+        "total": 249.9,
+        "status": "enviado"
+      },
+      "versao": 3,
+      "origem": "matriz",
+      "timestamp_origem": "2026-12-15T09:00:22.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:22.175-03:00"
+    },
+    {
+      "seq": 10,
+      "tabela": "clientes",
+      "chave": "C-003",
+      "operacao": "delete",
+      "antes": {
+        "nome": "Carla Fictícia",
+        "cidade": "Sorocaba",
+        "plano": "basico"
+      },
+      "depois": null,
+      "versao": 2,
+      "origem": "matriz",
+      "timestamp_origem": "2026-12-15T09:00:18.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:18.130-03:00"
+    },
+    {
+      "seq": 11,
+      "tabela": "clientes",
+      "chave": "C-003",
+      "operacao": "update",
+      "antes": {
+        "cidade": "Sorocaba"
+      },
+      "depois": {
+        "nome": "Carla Fictícia",
+        "cidade": "Itu",
+        "plano": "pro"
+      },
+      "versao": 3,
+      "origem": "filial",
+      "timestamp_origem": "2026-12-15T09:00:20.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:20.260-03:00"
+    },
+    {
+      "seq": 15,
+      "tabela": "estoque",
+      "chave": "SKU-9",
+      "operacao": "update",
+      "antes": {
+        "quantidade": 37
+      },
+      "depois": {
+        "produto": "Caderno fictício",
+        "quantidade": 35
+      },
+      "versao": 3,
+      "origem": "matriz",
+      "timestamp_origem": "2026-12-15T09:00:28.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:28.190-03:00"
+    },
+    {
+      "seq": 14,
+      "tabela": "pedidos",
+      "chave": "P-101",
+      "operacao": "insert",
+      "antes": null,
+      "depois": {
+        "cliente": "C-002",
+        "total": 89.9,
+        "status": "novo"
+      },
+      "versao": 1,
+      "origem": "matriz",
+      "timestamp_origem": "2026-12-15T09:00:26.000-03:00",
+      "timestamp_aplicacao": "2026-12-15T09:00:26.140-03:00"
+    }
+  ]
+}
