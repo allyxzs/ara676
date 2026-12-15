@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 676 — folhas de papel carbono">
+<rect x="62" y="62" width="150" height="150" rx="6" fill="#b9d2e8"/>
+<rect x="50" y="50" width="150" height="150" rx="6" fill="#f4e3a1"/>
+<rect x="38" y="38" width="150" height="150" rx="6" fill="#f3c6cf"/>
+<rect x="30" y="30" width="150" height="150" rx="6" fill="#2b2b30"/>
+<rect x="22" y="22" width="150" height="150" rx="6" fill="#fdfcf7" stroke="#c9c2b2" stroke-width="2"/>
+<line x1="48" y1="22" x2="48" y2="172" stroke="#c87878" stroke-width="2"/>
+<circle cx="36" cy="52" r="6" fill="#57462f"/><circle cx="36" cy="97" r="6" fill="#57462f"/><circle cx="36" cy="142" r="6" fill="#57462f"/>
+<text x="60" y="62" font-family="Georgia,serif" font-size="21" font-weight="bold" fill="#33302a">676</text>
+<line x1="60" y1="84" x2="156" y2="84" stroke="#5b84ae" stroke-width="3"/>
+<line x1="60" y1="106" x2="140" y2="106" stroke="#5b84ae" stroke-width="3"/>
+<line x1="60" y1="128" x2="150" y2="128" stroke="#5b84ae" stroke-width="3"/>
+<g transform="rotate(-9 118 150)"><rect x="58" y="134" width="120" height="32" rx="5" fill="none" stroke="#b02a26" stroke-width="3"/><text x="118" y="156" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#b02a26">REPLICADO</text></g>
+</svg>
